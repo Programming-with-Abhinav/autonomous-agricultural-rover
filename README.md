@@ -426,7 +426,3 @@ Affiliated to Dr. A.P.J. Abdul Kalam Technical University, Lucknow
 7. Arduino, *Arduino Language Reference and Servo Library*, https://www.arduino.cc/reference
 
 ---
-
-## 📜 License
-
-This project is released under the **MIT License** – see the [`LICENSE`](LICENSE) file.
