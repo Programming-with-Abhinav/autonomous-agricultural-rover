@@ -1,6 +1,6 @@
 # 🌱 Autonomous Agricultural Rover for Seed Sowing
 
-A **low-cost, lightweight (0.95 kg), six-wheel autonomous rover** that moves along a crop row, **drops one seed at a fixed interval**, and **stops to avoid obstacles**. The body is made of **layered cardboard**, and the whole prototype costs only **₹4,290**.
+A **low-cost, lightweight (0.95 kg), Four-wheel autonomous rover** that moves along a crop row, **drops one seed at a fixed interval**, and **stops to avoid obstacles**. The body is made of **layered cardboard**, and the whole prototype costs only **₹4,290**.
 
 > Project report for **Innovation & Design Thinking Lab (AID151)**
 > Department of Applied Sciences, Greater Noida Institute of Technology Engg. Institute, Greater Noida
